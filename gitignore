@@ -1,0 +1,36 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local databases and raw/private data
+*.duckdb
+*.db
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Customer-level / row-level analytical exports (keep private)
+customer_features.csv
+customer_rfm.csv
+customer_segments.csv
+customer_inactivity_labels.csv
+retention_action_candidates.csv
+
+# Power BI authoring files and implementation details
+*.pbix
+*DAX*.txt
+
+# Locally generated Power BI workbook
+powerbi/dashboard_data.xlsx

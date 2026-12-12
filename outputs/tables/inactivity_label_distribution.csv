@@ -1,0 +1,3 @@
+inactivity_label,customer_status,customer_count,customer_percentage
+0,Retained: At Least One Future Delivered Order,419,0.56
+1,Inactive: No Future Delivered Order,74968,99.44

@@ -1,0 +1,2 @@
+total_rows,distinct_orders,duplicate_order_rows,missing_customer_ids,missing_gross_values,negative_gross_values
+96478,96478,0,0,0,0

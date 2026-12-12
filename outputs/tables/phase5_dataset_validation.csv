@@ -1,0 +1,8 @@
+check,result
+Total rows,75387
+Unique customers,75387
+Missing customer IDs,0
+Duplicate customer IDs,0
+Missing target values,0
+Invalid target values,0
+Future order count validation,0

@@ -1,0 +1,12 @@
+,value
+model_cutoff_date,2018-05-31
+outcome_window_start,2018-06-01
+outcome_window_end,2018-08-29
+outcome_horizon_days,90
+total_customers,75387
+repeat_purchasers,419
+non_repeat_purchasers,74968
+number_of_features,13
+train_size,60309
+test_size,15078
+random_state,42
